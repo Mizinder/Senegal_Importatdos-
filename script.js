@@ -269,7 +269,7 @@ document.getElementById("adminForm").addEventListener("submit", event => {
   const username = document.getElementById("username").value.trim();
   const password = document.getElementById("password").value;
   const message = document.getElementById("loginMessage");
-  if (username === "Senegal" && password === "1993") {
+  if (username === "SenegalJF" && password === "1993JF") {
     message.style.color = "#25825b";
     message.textContent = "Acesso confirmado.";
     event.currentTarget.reset();
